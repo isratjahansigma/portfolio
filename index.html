@@ -1,0 +1,185 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Israt_Jahan_Sigma | Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="profile">
+      <div class="avatar">
+        <!-- Put your image: images/profile.jpg -->
+        <img src="profile.jpeg" >
+      </div>
+
+      <h1 class="name">Israt Jahan Sigma</h1>
+
+      <div class="social">
+        <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Skype"><i class="fa-brands fa-skype"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <nav class="menu">
+      <a class="active" href="#home"><i class="fa-solid fa-house"></i><span>Home</span></a>
+      <a href="#about"><i class="fa-regular fa-user"></i><span>About</span></a>
+      <a href="#resume"><i class="fa-regular fa-file-lines"></i><span>Resume</span></a>
+      <a href="#portfolio"><i class="fa-regular fa-images"></i><span>Portfolio</span></a>
+      <a href="#services"><i class="fa-solid fa-server"></i><span>Services</span></a>
+
+      <!--<button class="dropdown">
+        <span class="left">
+          <i class="fa-solid fa-caret-down"></i>
+          <span>Dropdown</span>
+        </span>
+        <i class="fa-solid fa-angle-down"></i>
+      </button>-->
+
+      <a href="#contact"><i class="fa-regular fa-envelope"></i><span>Contact</span></a>
+    </nav>
+  </aside>
+
+  <!-- Main -->
+  <main class="main" id="home">
+    <section class="hero">
+      <!-- Put your image: images/hero.jpg -->
+      <div class="hero-bg"></div>
+         
+      <div class="hero-content">
+        <h2>Israt Jahan Sigma</h2>
+        <p>I’m web developer</p>
+      </div>
+    </section>
+
+    <!-- Dummy sections so menu anchors work -->
+    <section id="about" class="section">
+      <h3>About me</h3><p>I am Israt Jahan Sigma, a passionate Web Developer.<br>
+I enjoy building clean and responsive websites using HTML and CSS.<br>Currently, I am learning JavaScript and improving my frontend skills.</p></section>
+    
+<section id="resume" class="section">
+      <h3>Resume</h3>
+     <div class="education">
+    <div class="edu-item">
+      <span class="edu-icon">🎓</span>
+      <div class="edu-text">
+        <h4>BSc in Computer Science</h4>
+        <p>University of Liberal Arts Bangladesh (2023 – Present)</p>
+      </div>
+    </div>
+  </div>
+  <h3>Skills</h3>
+    <div class="skill"> 
+  <span>HTML</span>
+  <div class="skill-bar">
+    <div class="skill-fill html" ></div>
+  </div>
+</div>
+   <div class="skill">
+  <span>CSS</span>
+  <div class="skill-bar">
+    <div class="skill-fill css"></div>
+  </div>
+</div>
+<div class="skill">
+  <span>JavaScript</span>
+  <div class="skill-bar">
+    <div class="skill-fill js"></div>
+  </div>
+</div>
+
+
+</section>
+    <section id="portfolio" class="section"><h3>Portfolio</h3>
+      <p>Some of my practice projects using HTML and CSS.</p>
+      <div class="portfolio-grid">
+    <div class="project">
+      <h3>Personal Portfolio Website</h3>
+      <p>I created this portfolio website using only HTML and CSS.</p>
+    </div>
+
+    <div class="project">
+      <h3>Simple Landing Page</h3>
+      <p>A basic landing page design made for practice.</p>
+    </div>
+
+    <div class="project">
+      <h3>Resume Website</h3>
+      <p>A resume-style page showing my education and skill section.</p>
+    </div>
+  </div>
+    </section>
+
+    <section id="services" class="section"><h3>Services</h3>
+      <p>What I can do for you.</p>
+      <div class="services-grid">
+    <div class="service-card">
+      <h3>Responsive Website</h3>
+      <p>I can create simple responsive websites using HTML and CSS.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>Landing Page Design</h3>
+      <p>I can design clean landing pages for personal or small business use.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>Website UI Fix</h3>
+      <p>I can fix layout issues, spacing, and responsiveness in your website.</p>
+    </div>
+  </div>
+    </section>
+
+    <section id="contact" class="section"><h3>Contact</h3>
+      <p>If you want to talk with me, feel free to message.</p>
+    <div class="contact-grid">
+    <!-- Left: Info -->
+    <div class="contact-card">
+      
+      <p><strong>Email:</strong> israt.jahan3.cse@ulab.edu.bd</p>
+      <p><strong>Phone:</strong> +8801XXXXXXXXX</p>
+      <p><strong>Location:</strong> Dhaka, Bangladesh</p>
+
+      <div class="contact-links">
+        <a href="#" target="_blank">GitHub</a>
+        <a href="#" target="_blank">LinkedIn</a>
+        <a href="#" target="_blank">Facebook</a>
+      </div>
+    </div>
+
+    <!-- Right: Form -->
+    <form class="contact-card contact-form">
+      <h3>Send Message</h3>
+
+      <label>Name</label>
+      <input type="text" placeholder="Your name" required>
+
+      <label>Email</label>
+      <input type="email" placeholder="Your email" required>
+
+      <label>Message</label>
+      <textarea rows="5" placeholder="Write your message..." required></textarea>
+
+      <button type="submit" class="btn-send">Send</button>
+
+      <p class="note">*This form is UI only (no backend).</p>
+    </form>
+  </div>
+    </section>
+
+  </main>
+<footer class="footer">
+  <p>© 2026 Israt Jahan Sigma. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
